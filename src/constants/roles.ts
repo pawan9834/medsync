@@ -1,0 +1,6 @@
+export const ROLES = {
+  PATIENT: 'PATIENT',
+  DOCTOR: 'DOCTOR',
+  LAB: 'LAB',
+  PHARMACIST: 'PHARMACIST',
+};
